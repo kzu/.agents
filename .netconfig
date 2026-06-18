@@ -5,8 +5,8 @@
 	weak
 [file ".gitignore"]
 	url = https://github.com/devlooped/oss/blob/main/.gitignore
-	sha = 79631d381bcb4439b2313888a585722adcd1fcbc
-	etag = c26776bc8fd1205fb3824e359f1868681e7291105eaa548dae7507200ee670bd
+	sha = 11680ae93d19eb536a8d903f191dfee5a351238a
+	etag = cdf95c41f5d77e89beb6656b30b72426169a5cfcbb2873705d2557d4eb0c364a
 	weak
 [file ".gitattributes"]
 	url = https://github.com/devlooped/oss/blob/main/.gitattributes
